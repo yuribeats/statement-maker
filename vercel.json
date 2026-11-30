@@ -16,16 +16,6 @@
       "includeFiles": "{data/credits.json.gz,data/traits.json.gz,data/jack-rating.json.gz,public/app.js,public/style.css,public/wallets.js,scripts/evm.mjs}"
     }
   },
-  "crons": [
-    {
-      "path": "/api/cron/floor",
-      "schedule": "* * * * *"
-    },
-    {
-      "path": "/api/cron/sync",
-      "schedule": "* * * * *"
-    }
-  ],
   "headers": [
     {
       "source": "/(.*)",
